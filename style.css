@@ -1,0 +1,67 @@
+/* Full page background with Stock Room image */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Stock room image with blurry effect using shorthand background */
+    background: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Blur overlay: Background-ai blur */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.4); /* Dark shade for contrast */
+    backdrop-filter: blur(8px); /* background blur */
+    z-index: -1;
+}
+
+/* Glassmorphism Card Style */
+.login-card {
+    width: 380px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.9); /* Slight transparency */
+    backdrop-filter: blur(10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Input Fields */
+.form-label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #444;
+}
+
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    background: #f8f9fa;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.1);
+}
+
+/* Primary Button */
+.btn-primary {
+    border-radius: 10px;
+    font-weight: 600;
+    background: #2c3e50; /* Corporate dark color */
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #1a252f;
+    transform: translateY(-2px);
+}
+
